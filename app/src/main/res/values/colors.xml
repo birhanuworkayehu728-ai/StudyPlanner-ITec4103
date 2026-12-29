@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3F51B5</color>
+    <color name="primary_variant">#303F9F</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#E8EAF6</color>
+    <color name="on_primary_container">#1A237E</color>
+
+    <color name="secondary">#00897B</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#E0F2F1</color>
+    <color name="on_secondary_container">#004D40</color>
+
+    <color name="bg_screen">#F5F7FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="stroke_subtle">#E1E6EF</color>
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#5A6577</color>
+    <color name="nav_bar_bg">#FFFFFF</color>
+
+    <color name="priority_high">#D32F2F</color>
+    <color name="priority_high_bg">#FFEBEE</color>
+    <color name="priority_medium">#ED6C02</color>
+    <color name="priority_medium_bg">#FFF3E0</color>
+    <color name="priority_low">#2E7D32</color>
+    <color name="priority_low_bg">#E8F5E9</color>
+
+    <color name="timer_study">#3F51B5</color>
+    <color name="timer_break">#00897B</color>
+    <color name="timer_track">#DFE4F2</color>
+    <color name="completed_text">#8E99A9</color>
+    <color name="danger">#C62828</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

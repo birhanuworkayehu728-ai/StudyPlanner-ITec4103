@@ -1,0 +1,178 @@
+<resources>
+    <string name="app_name">StudyPlanner</string>
+
+    <!-- Navigation -->
+    <string name="nav_plan">Plan</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Main / Plan Screen -->
+    <string name="title_plan">Study Plan</string>
+    <string name="plan_subtitle">Stay focused and hit every deadline</string>
+    <string name="tab_daily">Today</string>
+    <string name="tab_weekly">This Week</string>
+    <string name="default_count">0</string>
+    <string name="default_duration">0m</string>
+    <string name="default_timer_display">25:00</string>
+    <string name="default_weekly_hours">4</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_done">Done</string>
+    <string name="stat_studied_today">Studied Today</string>
+    <string name="empty_daily_title">No tasks due today</string>
+    <string name="empty_daily_message">Tap + to add an assignment, exam, or study goal for today.</string>
+    <string name="empty_weekly_title">No tasks this week</string>
+    <string name="empty_weekly_message">Tap + to plan your upcoming assignments and exam prep.</string>
+    <string name="action_add_task">Add task</string>
+    <string name="action_share_plan">Share study plan</string>
+    <string name="delete_task_title">Delete task?</string>
+    <string name="delete_task_message">Remove \"%1$s\" and cancel its reminder?</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="ok">OK</string>
+    <string name="due_prefix">Due: %1$s</string>
+    <string name="overdue_label">Overdue</string>
+
+    <!-- Add / Edit Task Screen -->
+    <string name="title_add_task">Add Task</string>
+    <string name="title_edit_task">Edit Task</string>
+    <string name="label_course">Course</string>
+    <string name="label_task_title">Task title</string>
+    <string name="hint_task_title">e.g. Finish Chapter 3 assignment</string>
+    <string name="label_description">Notes (optional)</string>
+    <string name="hint_description">Add topics, pages, or submission notes</string>
+    <string name="label_priority">Priority</string>
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+    <string name="label_deadline">Deadline</string>
+    <string name="btn_pick_date">Pick Date</string>
+    <string name="btn_pick_time">Pick Time</string>
+    <string name="label_reminder">Deadline Reminder</string>
+    <string name="reminder_none">No reminder</string>
+    <string name="reminder_15m">15 minutes before deadline</string>
+    <string name="reminder_1h">1 hour before deadline</string>
+    <string name="reminder_1d">1 day before deadline</string>
+    <string name="reminder_demo_1m">1 minute from now (Demo)</string>
+    <string name="btn_save_task">Save Task</string>
+    <string name="btn_manage_courses">Add a Course</string>
+    <string name="error_no_course">Please add a course first before creating a task.</string>
+    <string name="error_empty_title">Task title cannot be empty.</string>
+    <string name="error_title_too_short">Task title must be at least 3 characters.</string>
+    <string name="error_invalid_deadline">Please pick a valid deadline date and time.</string>
+    <string name="warning_past_deadline">Reminder skipped because the selected deadline is in the past.</string>
+    <string name="msg_task_saved">Task saved</string>
+    <string name="msg_reminder_set">Deadline reminder scheduled</string>
+
+    <!-- Courses Screen -->
+    <string name="title_courses">Courses</string>
+    <string name="courses_subtitle">Organize subjects and weekly study goals</string>
+    <string name="empty_courses_title">No courses yet</string>
+    <string name="empty_courses_message">Tap + to add your university courses.</string>
+    <string name="dialog_add_course">Add Course</string>
+    <string name="dialog_edit_course">Edit Course</string>
+    <string name="label_course_code">Course code</string>
+    <string name="hint_course_code">e.g. ITec3056</string>
+    <string name="label_course_name">Course name</string>
+    <string name="hint_course_name">e.g. Mobile Application Development</string>
+    <string name="label_weekly_target">Weekly goal (hours)</string>
+    <string name="hint_weekly_target">e.g. 5</string>
+    <string name="error_empty_code">Course code is required.</string>
+    <string name="error_empty_name">Course name is required.</string>
+    <string name="error_invalid_hours">Enter a valid number of hours (1–40).</string>
+    <string name="course_target_format">Target: %1$s / week</string>
+    <string name="course_tasks_count">%1$d active tasks</string>
+    <string name="course_tasks_single">1 active task</string>
+    <string name="btn_study">Study</string>
+    <string name="delete_course_title">Delete course?</string>
+    <string name="delete_course_message">Deleting \"%1$s\" will also remove its tasks and logged study sessions.</string>
+    <string name="msg_course_saved">Course saved</string>
+
+    <!-- Focus Timer Screen -->
+    <string name="title_timer">Focus Timer</string>
+    <string name="timer_subtitle">Keep running even when the app is minimized</string>
+    <string name="mode_study">Study Session</string>
+    <string name="mode_break">Break</string>
+    <string name="label_session_length">Session duration</string>
+    <string name="chip_1m_demo">1m Demo</string>
+    <string name="chip_15m">15m</string>
+    <string name="chip_25m">25m</string>
+    <string name="chip_45m">45m</string>
+    <string name="chip_5m">5m</string>
+    <string name="chip_10m">10m</string>
+    <string name="status_ready">Ready to focus</string>
+    <string name="status_studying">Focusing on %1$s</string>
+    <string name="status_break">Break time — rest your eyes</string>
+    <string name="status_paused">Paused</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_reset">Reset</string>
+    <string name="service_connected">Background timer service connected</string>
+    <string name="error_select_course">Please add/select a course before starting a study session.</string>
+
+    <!-- Progress Screen -->
+    <string name="title_progress">Progress</string>
+    <string name="progress_subtitle">Track total study time per course</string>
+    <string name="total_study_time">Total Time Studied</string>
+    <string name="tasks_completed_format">Tasks Completed: %1$d</string>
+    <string name="courses_count_format">Courses: %1$d</string>
+    <string name="progress_of_target">%1$s of %2$s weekly goal (%3$d%%)</string>
+    <string name="empty_progress_title">No courses tracked yet</string>
+    <string name="empty_progress_message">Add courses and complete a focus timer session to track progress.</string>
+    <string name="btn_start_focus">Start Focus Session</string>
+
+    <!-- Settings Screen -->
+    <string name="title_settings">Settings</string>
+    <string name="settings_subtitle">Customize appearance and share your plan</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="label_theme_mode">Theme Mode</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="label_text_size">Text Size</string>
+    <string name="size_small">Small</string>
+    <string name="size_normal">Normal</string>
+    <string name="size_large">Large</string>
+    <string name="size_xlarge">XL</string>
+    <string name="text_size_preview">Preview: Finish ITec3056 Mobile Application Development project and review Chapter 3 notes.</string>
+    <string name="section_export">Export &amp; Share</string>
+    <string name="export_description">Share your daily or weekly study plan as plain text via Telegram, SMS, Email, or Notes.</string>
+    <string name="btn_share_today">Share Today\'s Plan</string>
+    <string name="btn_share_week">Share Weekly Plan</string>
+    <string name="share_plan_subject">My Study Plan</string>
+    <string name="share_via">Share study plan via</string>
+    <string name="no_app_to_share">No compatible app found on this device to share text.</string>
+    <string name="share_empty_plan">No tasks found for this period to share.</string>
+    <string name="section_about">About</string>
+    <string name="about_text">Student Study Planner &amp; Focus Timer\nInjibara University — Department of IT\nITec4103 Mobile Application Development (Project 4)</string>
+
+    <!-- Notifications & Permissions -->
+    <string name="channel_timer_name">Focus Timer</string>
+    <string name="channel_timer_desc">Persistent countdown notification while a focus timer is running</string>
+    <string name="channel_alerts_name">Study Alerts &amp; Reminders</string>
+    <string name="channel_alerts_desc">Alerts when a study session ends or a task deadline is near</string>
+    <string name="notif_timer_study_title">Study session running</string>
+    <string name="notif_timer_break_title">Break session running</string>
+    <string name="notif_timer_paused_title">Timer paused</string>
+    <string name="notif_timer_remaining">%1$s remaining</string>
+    <string name="notif_study_done_title">Study session complete!</string>
+    <string name="notif_study_done_body">Great job! %1$d min logged for %2$s.</string>
+    <string name="notif_break_done_title">Break is over!</string>
+    <string name="notif_break_done_body">Ready to start your next focus session?</string>
+    <string name="notif_deadline_title">Upcoming deadline: %1$s</string>
+    <string name="notif_deadline_body">%1$s — due %2$s</string>
+    <string name="perm_notif_title">Allow notifications?</string>
+    <string name="perm_notif_message">Notifications let StudyPlanner display your running focus timer in the background and alert you when a session ends or a deadline is near.</string>
+    <string name="perm_notif_allow">Allow</string>
+    <string name="perm_notif_not_now">Not now</string>
+    <string name="perm_notif_denied">Notifications denied. The timer still runs in-app, but alerts won\'t appear.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_delete_task">Delete task</string>
+    <string name="cd_complete_task">Mark task complete</string>
+    <string name="cd_share">Share study plan</string>
+</resources>

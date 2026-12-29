@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome version of the StudyPlanner icon for Android 13+ themed home screens -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Planner outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,29 h30 a5,5 0 0 1 5,5 v22 M54,77 h-20 a5,5 0 0 1 -5,-5 v-38 a5,5 0 0 1 5,-5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- Binder notches -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,24 h3 v7 h-3 z M48,24 h3 v7 h-3 z M58,24 h3 v7 h-3 z" />
+
+    <!-- Checklist lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,46 h22 M36,56 h16 M36,66 h11"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Timer clock circle and hands -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,69 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,63 v6 l4,2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+</vector>
