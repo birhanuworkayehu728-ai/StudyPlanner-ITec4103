@@ -27,8 +27,9 @@ An offline-first Android productivity app built with **Kotlin**, **XML Views (`C
 - `FOREGROUND_SERVICE` & `FOREGROUND_SERVICE_SPECIAL_USE`: Keeps the user-initiated study focus timer running in the background.
 
 ## Group Members & Roles
-1. Member 1 — ID: ________ — Role: SQLite database, models & repository
-2. Member 2 — ID: ________ — Role: Add/Edit task screen, validation & deadline reminders
-3. Member 3 — ID: ________ — Role: Main daily/weekly plan view & `ACTION_SEND` sharing
-4. Member 4 — ID: ________ — Role: `FocusTimerService` (Foreground + Bound) & timer UI
-5. Member 5 — ID: ________ — Role: Progress summary, settings (dark mode & text size), testing & report
+1. Birhanu Workayehu — ID: INU1600969 — Role: SQLite database, models, repository & GitHub integration
+2. Elias Himanot — ID: INU1702047 — Role: Add/Edit task screen, validation & deadline reminders
+3. Dereje Getachew — ID: INU1601071 — Role: Main daily/weekly plan view & `ACTION_SEND` sharing
+4. Sewasew Asefa — ID: INU1601572 — Role: `FocusTimerService` (Foreground + Bound) & timer UI
+5. Zewudu Dersolign — ID: INU1601856 — Role: Progress summary, settings (dark mode & text size), testing & report
+6. Tsion Abel — ID: INU1601692 — Role: Courses management UI/dialog, custom app icon, adaptive layouts & unit tests
